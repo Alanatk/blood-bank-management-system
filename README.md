@@ -1,4 +1,4 @@
-# 🩸 Blood Bank Management System
+# 🩸 Blood Bank Management System  
 
 > A modern, secure, and full-stack **Blood Bank Management System** built with **React**, **Flask (Python)**, and **MySQL**. Designed for healthcare applications and academic project demonstrations.
 
